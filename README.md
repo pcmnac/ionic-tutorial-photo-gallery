@@ -66,6 +66,10 @@ npx cap open android  # needs Android Studio; iOS: npx cap open ios (Xcode)
 - **Dependabot** (`.github/dependabot.yml`) bumps everything weekly with a 3-day cooldown.
 - `npm audit` runs in CI and fails on high or critical advisories (`audit-level=high`). `overrides` pins `tar` (used only by the Capacitor CLI) to a patched version.
 
+## Documentation
+
+[AGENTS.md](./AGENTS.md) (guide for coding agents), [docs/adr](./docs/adr/README.md) (decision records) and [CONTRIBUTING.md](./CONTRIBUTING.md).
+
 ## Security
 
 See [SECURITY.md](./SECURITY.md).
